@@ -104,24 +104,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/YucciGG/Frostbound/refs/heads/main/Frostbound.webp",
       "readme": "https://github.com/YucciGG/Frostbound/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Frostbound.wabbajack_6ce902ba-1230-4f4d-b02a-19439b1d9674",
+      "download": "https://authored-files.wabbajack.org/Frostbound.wabbajack_7d54239f-becd-445c-8ed5-2e93a8eb68a3",
       "machineURL": "Frostbound",
       "discordURL": "",
       "websiteURL": "",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "Fd6baagVK+M=",
-      "Size": 2139774384,
-      "NumberOfArchives": 409,
-      "SizeOfArchives": 51704946774,
-      "NumberOfInstalledFiles": 180133,
-      "SizeOfInstalledFiles": 84444974397,
-      "TotalSize": 136149921171
+      "Hash": "Y2b/fwdeZM0=",
+      "Size": 1569900825,
+      "NumberOfArchives": 416,
+      "SizeOfArchives": 50984346598,
+      "NumberOfInstalledFiles": 152934,
+      "SizeOfInstalledFiles": 80475768378,
+      "TotalSize": 131460114976
     },
-    "version": "0.4.0",
+    "version": "0.5.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-10-02T08:25:01.1655122Z",
+    "dateUpdated": "2026-12-12T20:22:02.1067094Z",
     "repositoryName": ""
   }
 ]
