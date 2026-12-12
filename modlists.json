@@ -108,7 +108,12 @@
       "machineURL": "Frostbound",
       "discordURL": "",
       "websiteURL": "",
-      "nexusCollection": null
+      "nexusCollection": {
+        "collectionId": "566875",
+        "slug": "y0saio",
+        "domainName": "skyrimspecialedition",
+        "lastRevisionNumber": 1
+      }
     },
     "download_metadata": {
       "Hash": "Y2b/fwdeZM0=",
